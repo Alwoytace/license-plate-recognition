@@ -22,7 +22,7 @@
 
 1. 克隆仓库：
     ```sh
-    git clone https://gitee.com/alwoytace/license-plate-recognition.git
+    git clone https://gitee.com/your-username/license-plate-recognition.git
     cd license-plate-recognition
     ```
 
@@ -61,6 +61,9 @@
     ```
 
 3. 打开浏览器，访问本地服务器，选择图片并点击识别。
+
+4. 下载并安装中文字体：
+   [中文字体下载链接](https://github.com/szad670401/HyperLPR/blob/master/resource/font/platech.ttf?raw=true)
 
 ## 参与贡献
 
